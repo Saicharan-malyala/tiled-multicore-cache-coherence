@@ -295,7 +295,7 @@ module tb_mesh_cov_extra;
       // victim writeback asserts mem_wr[h]=1 while mem_stall_mask[h]=1.
       for (int tg = 0; tg < 4; tg++) begin
         awr  = mk_addr(tg, h, 7, tg[1:0]);
-        gold = {8{64'hA5A5_5A5A_3C3C_C3C3}} ^ {8{32'(h * 16 + tg), 32'hDEAD_BEEF}};
+        gold = {8{64'hA5A5_5A5A_3C3C_C3C3}} ^ {8{32'(h * 16 + tg), 32'hC0DE_CDAC}};
         issue_op((h + 1) & 3, CORE_STORE, awr, gold, rdata, hit);
         issue_op((h + 1) & 3, CORE_FLUSH, awr, '0,   rdata, hit);
       end
@@ -303,7 +303,7 @@ module tb_mesh_cov_extra;
       // line in L2 set 7) pushes directly to wb_* via rem_resp_hit &&
       // rem_resp_dirty WITHOUT entering S_MEM_RD, so mem_wr[h]=1 overlaps mem_ready[h]=0.
       ab   = mk_addr(3, h, 7, 3);
-      gold = {8{64'hA5A5_5A5A_3C3C_C3C3}} ^ {8{32'(h * 16 + 3), 32'hDEAD_BEEF}};
+      gold = {8{64'hA5A5_5A5A_3C3C_C3C3}} ^ {8{32'(h * 16 + 3), 32'hC0DE_CDAC}};
       mem_stall_mask[h] = 1'b1;
       fork
         begin

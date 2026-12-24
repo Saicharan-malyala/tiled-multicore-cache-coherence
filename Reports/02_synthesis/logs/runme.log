@@ -1,0 +1,1565 @@
+
+*** Running vivado
+    with args -log fpga_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source fpga_top.tcl
+
+
+WARNING: Default location for XILINX_HLS not found
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Thu Dec 24 18:00:10 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source fpga_top.tcl -notrace
+Command: synth_design -top fpga_top -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 12368
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1070.809 ; gain = 466.859
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'fpga_top' [C:/Users/saich/Downloads/cdac_project/rtl/mesh/fpga_top.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'core_proc' [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+	Parameter TILE_ID bound to: 2'b00 
+	Parameter SELF_TEST bound to: 1'b1 
+	Parameter TIMEOUT_CYCLES bound to: 32'sb00000000000000000000001000000000 
+INFO: [Synth 8-226] default block is never used [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:114]
+INFO: [Synth 8-6155] done synthesizing module 'core_proc' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'core_proc__parameterized0' [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+	Parameter TILE_ID bound to: 2'b01 
+	Parameter SELF_TEST bound to: 1'b0 
+	Parameter TIMEOUT_CYCLES bound to: 32'sb00000000000000000000001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'core_proc__parameterized0' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'core_proc__parameterized1' [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+	Parameter TILE_ID bound to: 2'b10 
+	Parameter SELF_TEST bound to: 1'b0 
+	Parameter TIMEOUT_CYCLES bound to: 32'sb00000000000000000000001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'core_proc__parameterized1' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'core_proc__parameterized2' [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+	Parameter TILE_ID bound to: 2'b11 
+	Parameter SELF_TEST bound to: 1'b0 
+	Parameter TIMEOUT_CYCLES bound to: 32'sb00000000000000000000001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'core_proc__parameterized2' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'fpga_mem' [C:/Users/saich/Downloads/cdac_project/rtl/mesh/fpga_mem.sv:8]
+	Parameter MEM_LINES bound to: 32'sb00000000000000000000000100000000 
+INFO: [Synth 8-6155] done synthesizing module 'fpga_mem' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/mesh/fpga_mem.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:84708]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 10.000000 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 20.000000 - type: double 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (0#1) [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:84708]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:2676]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:2676]
+INFO: [Synth 8-6157] synthesizing module 'reset_sync' [C:/Users/saich/Downloads/cdac_project/rtl/prim/reset_sync.sv:7]
+	Parameter ACTIVE_HIGH bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'reset_sync' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/prim/reset_sync.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'mesh_top' [C:/Users/saich/Downloads/cdac_project/rtl/mesh/mesh_top.sv:6]
+	Parameter DMA_EN bound to: 1'b0 
+	Parameter L1_ACTIVE bound to: 4'b0001 
+INFO: [Synth 8-6157] synthesizing module 'cpu_tile' [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+	Parameter TILE_ID bound to: 2'b00 
+	Parameter PORT_MASK bound to: 5'b01011 
+	Parameter CORE_EN bound to: 1'b1 
+INFO: [Synth 8-6157] synthesizing module 'l1_mesi_ctrl' [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:14]
+	Parameter CORE_EN bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'l1_mesi_ctrl' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:14]
+INFO: [Synth 8-6157] synthesizing module 'router' [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+	Parameter PORT_MASK bound to: 5'b01011 
+INFO: [Synth 8-6155] done synthesizing module 'router' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+INFO: [Synth 8-6157] synthesizing module 'nic' [C:/Users/saich/Downloads/cdac_project/rtl/nic/nic.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'nic' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/nic/nic.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'dir_ctrl' [C:/Users/saich/Downloads/cdac_project/rtl/directory/dir_ctrl.sv:12]
+	Parameter DMA_EN bound to: 1'b0 
+	Parameter PROBE_EN bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'dir_ctrl' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/directory/dir_ctrl.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'l2_ctrl' [C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_ctrl.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'l2_bank' [C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_bank.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'l2_bank' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_bank.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'l2_ctrl' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_ctrl.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'l2_mem_adapter' [C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_mem_adapter.sv:12]
+INFO: [Synth 8-6155] done synthesizing module 'l2_mem_adapter' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_mem_adapter.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'intra_tile_mux' [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+	Parameter TILE_ID bound to: 2'b00 
+INFO: [Synth 8-6157] synthesizing module 'home_decode' [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+	Parameter TILE_ID bound to: 2'b00 
+INFO: [Synth 8-6155] done synthesizing module 'home_decode' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'intra_tile_mux' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_tile' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'cpu_tile__parameterized0' [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+	Parameter TILE_ID bound to: 2'b01 
+	Parameter PORT_MASK bound to: 5'b01101 
+	Parameter CORE_EN bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'l1_mesi_ctrl__parameterized0' [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:14]
+	Parameter CORE_EN bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'l1_mesi_ctrl__parameterized0' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:14]
+INFO: [Synth 8-6157] synthesizing module 'router__parameterized0' [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+	Parameter PORT_MASK bound to: 5'b01101 
+INFO: [Synth 8-6155] done synthesizing module 'router__parameterized0' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+INFO: [Synth 8-6157] synthesizing module 'intra_tile_mux__parameterized0' [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+	Parameter TILE_ID bound to: 2'b01 
+INFO: [Synth 8-6157] synthesizing module 'home_decode__parameterized0' [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+	Parameter TILE_ID bound to: 2'b01 
+INFO: [Synth 8-6155] done synthesizing module 'home_decode__parameterized0' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'intra_tile_mux__parameterized0' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_tile__parameterized0' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'cpu_tile__parameterized1' [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+	Parameter TILE_ID bound to: 2'b10 
+	Parameter PORT_MASK bound to: 5'b10011 
+	Parameter CORE_EN bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'router__parameterized1' [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+	Parameter PORT_MASK bound to: 5'b10011 
+INFO: [Synth 8-6155] done synthesizing module 'router__parameterized1' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+INFO: [Synth 8-6157] synthesizing module 'intra_tile_mux__parameterized1' [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+	Parameter TILE_ID bound to: 2'b10 
+INFO: [Synth 8-6157] synthesizing module 'home_decode__parameterized1' [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+	Parameter TILE_ID bound to: 2'b10 
+INFO: [Synth 8-6155] done synthesizing module 'home_decode__parameterized1' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'intra_tile_mux__parameterized1' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_tile__parameterized1' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'cpu_tile__parameterized2' [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+	Parameter TILE_ID bound to: 2'b11 
+	Parameter PORT_MASK bound to: 5'b10101 
+	Parameter CORE_EN bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'router__parameterized2' [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+	Parameter PORT_MASK bound to: 5'b10101 
+INFO: [Synth 8-6155] done synthesizing module 'router__parameterized2' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:14]
+INFO: [Synth 8-6157] synthesizing module 'intra_tile_mux__parameterized2' [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+	Parameter TILE_ID bound to: 2'b11 
+INFO: [Synth 8-6157] synthesizing module 'home_decode__parameterized2' [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+	Parameter TILE_ID bound to: 2'b11 
+INFO: [Synth 8-6155] done synthesizing module 'home_decode__parameterized2' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'intra_tile_mux__parameterized2' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_tile__parameterized2' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'mesh_top' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/mesh/mesh_top.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'fpga_top' (0#1) [C:/Users/saich/Downloads/cdac_project/rtl/mesh/fpga_top.sv:10]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[0][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[0][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[0][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[0][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[1][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[1][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[1][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[1][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[2][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[2][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[2][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[2][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[3][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[3][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[3][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element g_active.way_dirty_reg[3][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv:602]
+WARNING: [Synth 8-6014] Unused sequential element sa_rr_p_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:309]
+WARNING: [Synth 8-6014] Unused sequential element sa_rr_p_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:309]
+WARNING: [Synth 8-6014] Unused sequential element link_p_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:310]
+WARNING: [Synth 8-6014] Unused sequential element link_p_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:310]
+WARNING: [Synth 8-6014] Unused sequential element link_vc_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:311]
+WARNING: [Synth 8-6014] Unused sequential element link_vc_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:311]
+WARNING: [Synth 8-6014] Unused sequential element link_act_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:312]
+WARNING: [Synth 8-6014] Unused sequential element link_act_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:312]
+WARNING: [Synth 8-6014] Unused sequential element link_rem_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:313]
+WARNING: [Synth 8-6014] Unused sequential element link_rem_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:313]
+WARNING: [Synth 8-6014] Unused sequential element out_vld_q_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:314]
+WARNING: [Synth 8-6014] Unused sequential element out_vld_q_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:314]
+WARNING: [Synth 8-6014] Unused sequential element out_vc_q_reg[2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:168]
+WARNING: [Synth 8-6014] Unused sequential element out_vc_q_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:168]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[2][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[2][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[2][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[2][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[2][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[2][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[2][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[2][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[2][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[2][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[2][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[2][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[4][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[4][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[2][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[2][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[2][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[2][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[4][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element rem_reg[4][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:323]
+WARNING: [Synth 8-6014] Unused sequential element bank_pending_reg was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/directory/dir_ctrl.sv:1076]
+WARNING: [Synth 8-6014] Unused sequential element rx_hdr_excl_reg was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/directory/dir_ctrl.sv:1086]
+WARNING: [Synth 8-6014] Unused sequential element sa_rr_p_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:309]
+WARNING: [Synth 8-6014] Unused sequential element sa_rr_p_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:309]
+WARNING: [Synth 8-6014] Unused sequential element link_p_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:310]
+WARNING: [Synth 8-6014] Unused sequential element link_p_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:310]
+WARNING: [Synth 8-6014] Unused sequential element link_vc_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:311]
+WARNING: [Synth 8-6014] Unused sequential element link_vc_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:311]
+WARNING: [Synth 8-6014] Unused sequential element link_act_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:312]
+WARNING: [Synth 8-6014] Unused sequential element link_act_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:312]
+WARNING: [Synth 8-6014] Unused sequential element link_rem_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:313]
+WARNING: [Synth 8-6014] Unused sequential element link_rem_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:313]
+WARNING: [Synth 8-6014] Unused sequential element out_vld_q_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:314]
+WARNING: [Synth 8-6014] Unused sequential element out_vld_q_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:314]
+WARNING: [Synth 8-6014] Unused sequential element out_vc_q_reg[1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:168]
+WARNING: [Synth 8-6014] Unused sequential element out_vc_q_reg[4] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:168]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[1][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[1][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[1][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[1][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_wr_reg[4][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:317]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[1][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[1][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[1][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[1][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element in_rd_reg[4][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:318]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[1][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[1][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[1][2] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[1][3] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[4][0] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+WARNING: [Synth 8-6014] Unused sequential element route_reg[4][1] was removed.  [C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv:321]
+INFO: [Common 17-14] Message 'Synth 8-6014' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-3917] design fpga_top has port led[3] driven by constant 1
+WARNING: [Synth 8-7129] Port dir_req_wstrb[63] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[62] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[61] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[60] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[59] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[58] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[57] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[56] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[55] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[54] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[53] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[52] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[51] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[50] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[49] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[48] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[47] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[46] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[45] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[44] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[43] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[42] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[41] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[40] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[39] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[38] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[37] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[36] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[35] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[34] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[33] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[32] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[31] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[30] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[29] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[28] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[27] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[26] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[25] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[24] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[23] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[22] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[21] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[20] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[19] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[18] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[17] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[16] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[15] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[14] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[13] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[12] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[11] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[10] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[9] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[8] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[7] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[6] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[5] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[4] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[3] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[2] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[1] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dir_req_wstrb[0] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[20] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[19] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[18] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[17] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[16] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[15] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[14] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[13] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[12] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[11] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[10] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[9] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[8] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[7] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[6] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[5] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[4] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[3] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[2] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[1] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port victim_tag[0] in module l2_mem_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_addr[5] in module l2_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_addr[4] in module l2_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_addr[3] in module l2_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_addr[2] in module l2_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_addr[1] in module l2_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_addr[0] in module l2_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[63] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[62] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[61] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[60] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[59] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[58] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[57] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[56] in module dir_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bank_rsp_rstrb[55] in module dir_ctrl is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1683.363 ; gain = 1079.414
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1683.363 ; gain = 1079.414
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1683.363 ; gain = 1079.414
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1690.652 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/saich/Downloads/cdac_project/syn/fpga/design.xdc]
+Finished Parsing XDC File [C:/Users/saich/Downloads/cdac_project/syn/fpga/design.xdc]
+Parsing XDC File [C:/Users/saich/Downloads/cdac_project/syn/fpga/zedboard_board.xdc]
+Finished Parsing XDC File [C:/Users/saich/Downloads/cdac_project/syn/fpga/zedboard_board.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/saich/Downloads/cdac_project/syn/fpga/zedboard_board.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/fpga_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/fpga_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1859.395 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 1859.395 ; gain = 1255.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 1859.395 ; gain = 1255.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property ASYNC_REG = true for u_rst_sync/rst_sync_meta_reg. (constraint file  C:/Users/saich/Downloads/cdac_project/syn/fpga/design.xdc, line 15).
+Applied set_property ASYNC_REG = true for u_rst_sync/rst_sync_q_reg. (constraint file  C:/Users/saich/Downloads/cdac_project/syn/fpga/design.xdc, line 15).
+Applied set_property SHREG_EXTRACT = NO for u_rst_sync/rst_sync_meta_reg. (constraint file  C:/Users/saich/Downloads/cdac_project/syn/fpga/design.xdc, line 16).
+Applied set_property SHREG_EXTRACT = NO for u_rst_sync/rst_sync_q_reg. (constraint file  C:/Users/saich/Downloads/cdac_project/syn/fpga/design.xdc, line 16).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 1859.395 ; gain = 1255.445
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'g_selftest.state_reg' in module 'core_proc'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  D_IDLE |                              000 |                              000
+                D_WR_REQ |                              001 |                              001
+               D_WR_WAIT |                              010 |                              010
+               D_RD1_REQ |                              011 |                              011
+              D_RD1_WAIT |                              100 |                              100
+               D_RD2_REQ |                              101 |                              101
+              D_RD2_WAIT |                              110 |                              110
+                  D_DONE |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'g_selftest.state_reg' using encoding 'sequential' in module 'core_proc'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:16 ; elapsed = 00:01:19 . Memory (MB): peak = 1859.395 ; gain = 1255.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 48    
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 16    
+	   2 Input    6 Bit       Adders := 93    
+	   5 Input    6 Bit       Adders := 36    
+	   2 Input    5 Bit       Adders := 36    
+	   2 Input    4 Bit       Adders := 73    
+	   4 Input    4 Bit       Adders := 4     
+	   3 Input    4 Bit       Adders := 16    
+	   4 Input    3 Bit       Adders := 109   
+	   3 Input    3 Bit       Adders := 5     
+	   2 Input    3 Bit       Adders := 132   
+	   2 Input    2 Bit       Adders := 166   
++---Registers : 
+	              512 Bit    Registers := 39    
+	              448 Bit    Registers := 8     
+	              256 Bit    Registers := 4     
+	               64 Bit    Registers := 52    
+	               34 Bit    Registers := 4     
+	               32 Bit    Registers := 104   
+	               26 Bit    Registers := 48    
+	               24 Bit    Registers := 16    
+	               21 Bit    Registers := 8     
+	               16 Bit    Registers := 1     
+	                6 Bit    Registers := 317   
+	                5 Bit    Registers := 32    
+	                4 Bit    Registers := 201   
+	                3 Bit    Registers := 569   
+	                2 Bit    Registers := 255   
+	                1 Bit    Registers := 971   
++---RAMs : 
+	             128K Bit	(256 X 512 bit)          RAMs := 4     
+	              16K Bit	(32 X 512 bit)          RAMs := 4     
+	               4K Bit	(8 X 512 bit)          RAMs := 4     
+	             1024 Bit	(16 X 64 bit)          RAMs := 32    
++---Muxes : 
+	   2 Input  512 Bit        Muxes := 46    
+	   5 Input  512 Bit        Muxes := 1     
+	   3 Input  512 Bit        Muxes := 6     
+	   4 Input  512 Bit        Muxes := 1     
+	   2 Input  448 Bit        Muxes := 8     
+	   2 Input  256 Bit        Muxes := 4     
+	   2 Input   64 Bit        Muxes := 36    
+	  10 Input   64 Bit        Muxes := 5     
+	   4 Input   64 Bit        Muxes := 37    
+	   5 Input   64 Bit        Muxes := 48    
+	   4 Input   34 Bit        Muxes := 8     
+	   2 Input   34 Bit        Muxes := 4     
+	   2 Input   33 Bit        Muxes := 4     
+	   2 Input   32 Bit        Muxes := 340   
+	   4 Input   32 Bit        Muxes := 20    
+	   3 Input   32 Bit        Muxes := 4     
+	   2 Input   26 Bit        Muxes := 266   
+	   5 Input   26 Bit        Muxes := 2     
+	   3 Input   26 Bit        Muxes := 2     
+	   4 Input   26 Bit        Muxes := 50    
+	   4 Input   24 Bit        Muxes := 9     
+	   2 Input   23 Bit        Muxes := 4     
+	   4 Input   21 Bit        Muxes := 4     
+	   2 Input   21 Bit        Muxes := 8     
+	   8 Input   16 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 136   
+	   4 Input    6 Bit        Muxes := 84    
+	   5 Input    6 Bit        Muxes := 48    
+	   3 Input    6 Bit        Muxes := 96    
+	   2 Input    5 Bit        Muxes := 208   
+	   4 Input    5 Bit        Muxes := 48    
+	   2 Input    4 Bit        Muxes := 1257  
+	   6 Input    4 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 75    
+	   4 Input    4 Bit        Muxes := 113   
+	   5 Input    4 Bit        Muxes := 5     
+	   3 Input    3 Bit        Muxes := 14    
+	   2 Input    3 Bit        Muxes := 1134  
+	   4 Input    3 Bit        Muxes := 329   
+	   5 Input    3 Bit        Muxes := 4     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3469  
+	   3 Input    2 Bit        Muxes := 92    
+	   4 Input    2 Bit        Muxes := 137   
+	   5 Input    2 Bit        Muxes := 26    
+	   6 Input    2 Bit        Muxes := 12    
+	   9 Input    2 Bit        Muxes := 48    
+	   2 Input    1 Bit        Muxes := 6016  
+	   6 Input    1 Bit        Muxes := 36    
+	   4 Input    1 Bit        Muxes := 420   
+	   5 Input    1 Bit        Muxes := 74    
+	   3 Input    1 Bit        Muxes := 54    
+	   8 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design fpga_top has port led[3] driven by constant 1
+INFO: [Synth 8-5544] ROM "msg_to_vc1" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc1" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_valid driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_is_write driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[31] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[30] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[29] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[28] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[27] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[26] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[25] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[24] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[23] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[22] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[21] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[20] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[19] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[18] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[17] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[16] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[15] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[14] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[13] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[12] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[11] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[10] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[9] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[8] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[7] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[6] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[5] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[4] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[3] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[2] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[1] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_addr[0] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[511] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[510] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[509] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[508] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[507] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[506] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[505] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[504] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[503] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[502] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[501] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[500] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[499] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[498] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[497] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[496] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[495] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[494] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[493] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[492] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[491] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[490] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[489] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[488] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[487] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[486] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[485] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[484] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[483] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[482] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[481] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[480] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[479] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[478] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[477] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[476] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[475] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[474] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[473] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[472] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[471] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[470] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[469] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[468] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[467] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[466] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[465] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[464] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[463] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[462] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[461] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[460] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[459] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[458] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[457] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[456] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[455] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[454] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[453] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[452] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[451] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[450] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[449] driven by constant 0
+WARNING: [Synth 8-3917] design l1_mesi_ctrl has port bank_req_wdata[448] driven by constant 0
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.txq_excl_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.txq_excl_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.txq_excl_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.txq_excl_reg[3] )
+INFO: [Synth 8-3886] merging instance 'g_active.tx_len_reg[1]' (FDCE) to 'g_active.tx_len_reg[2]'
+INFO: [Synth 8-3886] merging instance 'g_active.tx_len_reg[2]' (FDCE) to 'g_active.tx_len_reg[4]'
+INFO: [Synth 8-3886] merging instance 'g_active.tx_len_reg[4]' (FDCE) to 'g_active.tx_len_reg[5]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.tx_len_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.tx_oflow_o_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\g_active.tx_cur_excl_reg )
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (u_nic/\tx_len_reg[0] )
+INFO: [Synth 8-3886] merging instance 'u_nic/tx_len_reg[1]' (FDCE) to 'u_nic/tx_len_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_nic/tx_len_reg[2]' (FDCE) to 'u_nic/tx_len_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_nic/tx_len_reg[4]' (FDCE) to 'u_nic/tx_len_reg[5]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_nic/\tx_len_reg[5] )
+INFO: [Synth 8-3886] merging instance 'u_nic/rx_wr_reg[0][0]' (FDCE) to 'u_nic/rx_wr_reg[1][0]'
+INFO: [Synth 8-3886] merging instance 'u_nic/rx_wr_reg[1][0]' (FDCE) to 'u_nic/rx_wr_reg[3][0]'
+INFO: [Synth 8-3886] merging instance 'u_nic/rx_wr_reg[2][0]' (FDCE) to 'u_nic/rx_wr_reg[3][0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_nic/\rx_wr_reg[3][0] )
+INFO: [Synth 8-3886] merging instance 'u_nic/rx_wr_reg[0][1]' (FDCE) to 'u_nic/rx_wr_reg[1][1]'
+INFO: [Synth 8-3886] merging instance 'u_nic/rx_wr_reg[1][1]' (FDCE) to 'u_nic/rx_wr_reg[3][1]'
+INFO: [Synth 8-3886] merging instance 'u_nic/rx_wr_reg[2][1]' (FDCE) to 'u_nic/rx_wr_reg[3][1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_nic/\rx_wr_reg[3][1] )
+INFO: [Synth 8-3886] merging instance 'u_mux/lock_l1_len_reg[1]' (FDCE) to 'u_mux/lock_l1_len_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_mux/\lock_l1_len_reg[2] )
+INFO: [Synth 8-3886] merging instance 'u_mux/lock_nic_len_reg[1]' (FDCE) to 'u_mux/lock_nic_len_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_mux/\lock_nic_len_reg[2] )
+INFO: [Synth 8-3886] merging instance 'u_mux/lock_dir_len_reg[1]' (FDCE) to 'u_mux/lock_dir_len_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_mux/\lock_dir_len_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[3].in_slot_route_reg[3][3][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[3].in_slot_route_reg[3][3][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[3].in_slot_route_reg[3][3][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[3].in_slot_route_reg[3][3][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[3].in_slot_route_reg[1][3][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[3].in_slot_route_reg[1][3][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[3].in_slot_route_reg[1][3][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[3].in_slot_route_reg[1][3][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[3].in_slot_route_reg[0][3][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[3].in_slot_route_reg[0][3][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[3].in_slot_route_reg[0][3][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[3].in_slot_route_reg[0][3][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[2].in_slot_route_reg[3][2][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[2].in_slot_route_reg[3][2][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[2].in_slot_route_reg[3][2][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[2].in_slot_route_reg[3][2][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[2].in_slot_route_reg[1][2][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[2].in_slot_route_reg[1][2][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[2].in_slot_route_reg[1][2][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[2].in_slot_route_reg[1][2][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[2].in_slot_route_reg[0][2][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[2].in_slot_route_reg[0][2][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[2].in_slot_route_reg[0][2][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[2].in_slot_route_reg[0][2][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[1].in_slot_route_reg[3][1][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[1].in_slot_route_reg[3][1][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[1].in_slot_route_reg[3][1][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[1].in_slot_route_reg[3][1][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[1].in_slot_route_reg[1][1][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[1].in_slot_route_reg[1][1][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[1].in_slot_route_reg[1][1][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[1].in_slot_route_reg[1][1][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[1].in_slot_route_reg[0][1][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[1].in_slot_route_reg[0][1][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[1].in_slot_route_reg[0][1][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[1].in_slot_route_reg[0][1][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[0].in_slot_route_reg[3][0][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[0].in_slot_route_reg[3][0][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[0].in_slot_route_reg[3][0][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[3].g_p_on.g_in_vc[0].in_slot_route_reg[3][0][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[0].in_slot_route_reg[1][0][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[0].in_slot_route_reg[1][0][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[0].in_slot_route_reg[1][0][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[1].g_p_on.g_in_vc[0].in_slot_route_reg[1][0][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[0].in_slot_route_reg[0][0][0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[0].in_slot_route_reg[0][0][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[0].in_slot_route_reg[0][0][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\g_in_ram[0].g_p_on.g_in_vc[0].in_slot_route_reg[0][0][3][2] )
+INFO: [Synth 8-3886] merging instance 'u_router/in_credit_ret_reg[4][0]' (FDC) to 'u_router/in_credit_ret_reg[4][3]'
+INFO: [Synth 8-3886] merging instance 'u_router/in_credit_ret_reg[4][1]' (FDC) to 'u_router/in_credit_ret_reg[4][3]'
+INFO: [Synth 8-3886] merging instance 'u_router/in_credit_ret_reg[4][2]' (FDC) to 'u_router/in_credit_ret_reg[4][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_credit_ret_reg[4][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][3][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][3][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][3][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][3][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\pkt_vld_reg[4][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\pkt_vld_reg[2][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[2][3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][3][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[2][3][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][3][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[2][3][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][2][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][2][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][2][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][2][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\pkt_vld_reg[4][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\pkt_vld_reg[2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[2][2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][2][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[2][2][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][2][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[2][2][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][1][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][1][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[4][1][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\in_cnt_reg[2][1][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\pkt_vld_reg[4][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\pkt_vld_reg[2][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_router/\age_reg[4][1][2] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_1/rxf_reg_0_15_42_47 from module nic__1 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_1/rxf_reg_0_15_36_41 from module nic__1 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_1/rxf_reg_0_15_30_35 from module nic__1 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_1/rxf_reg_0_15_36_41 from module nic__1 due to constant propagation
+INFO: [Synth 8-3886] merging instance 'u_mux/q_wr_reg[0][3][4]' (FDCE) to 'u_mux/q_wr_reg[0][1][4]'
+INFO: [Synth 8-3886] merging instance 'u_mux/q_wr_reg[0][3][0]' (FDCE) to 'u_mux/q_wr_reg[0][1][0]'
+INFO: [Synth 8-3886] merging instance 'u_mux/q_wr_reg[0][3][1]' (FDCE) to 'u_mux/q_wr_reg[0][1][1]'
+INFO: [Synth 8-3886] merging instance 'u_mux/q_wr_reg[0][3][2]' (FDCE) to 'u_mux/q_wr_reg[0][1][2]'
+INFO: [Synth 8-3886] merging instance 'u_mux/q_wr_reg[0][3][3]' (FDCE) to 'u_mux/q_wr_reg[0][1][3]'
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_dirty_reg[0]' (FDCE) to 'u_l2/l1_q_dirty_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_dirty_reg[1]' (FDCE) to 'u_l2/l1_q_dirty_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_dirty_reg[2]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_dirty_reg[3]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][11]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][11]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][11]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][11]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][12]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][12]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][12]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][12]' (FDCE) to 'u_l2/l1_q_we_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_we_reg[0]' (FDCE) to 'u_l2/l1_q_we_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_we_reg[1]' (FDCE) to 'u_l2/l1_q_we_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_we_reg[2]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_we_reg[3]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][8]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][8]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][8]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][8]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][9]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][9]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][9]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][9]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][10]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][10]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][10]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][10]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][29]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][29]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][29]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][29]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][30]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][30]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][30]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][30]' (FDCE) to 'u_l2/l1_q_addr_reg[0][31]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][31]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][31]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][31]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][31]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][26]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][26]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][26]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][26]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][27]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][27]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][27]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][27]' (FDCE) to 'u_l2/l1_q_addr_reg[0][28]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][28]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][28]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][28]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][28]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][23]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][23]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][23]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][23]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][24]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][24]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][24]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][24]' (FDCE) to 'u_l2/l1_q_addr_reg[0][25]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][25]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][25]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][25]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][25]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][20]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][20]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][20]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][20]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][21]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][21]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][21]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][21]' (FDCE) to 'u_l2/l1_q_addr_reg[0][22]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][22]' (FDCE) to 'u_l2/l1_q_addr_reg[0][19]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[1][22]' (FDCE) to 'u_l2/l1_q_addr_reg[0][19]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[2][22]' (FDCE) to 'u_l2/l1_q_addr_reg[0][19]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[3][22]' (FDCE) to 'u_l2/l1_q_addr_reg[0][19]'
+INFO: [Synth 8-3886] merging instance 'u_l2/l1_q_addr_reg[0][17]' (FDCE) to 'u_l2/l1_q_addr_reg[0][19]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_510_511 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_504_509 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_462_467 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_456_461 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_450_455 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_444_449 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_438_443 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_432_437 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_492_497 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_486_491 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_480_485 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_474_479 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_468_473 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_498_503 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_390_395 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_384_389 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_378_383 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_372_377 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_366_371 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_360_365 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_420_425 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_414_419 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_408_413 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_402_407 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_396_401 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_426_431 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_318_323 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_312_317 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_306_311 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_300_305 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_294_299 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_288_293 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_348_353 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_342_347 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_336_341 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_330_335 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_324_329 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_354_359 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_246_251 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_240_245 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_234_239 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_228_233 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_222_227 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_216_221 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_276_281 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_270_275 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_264_269 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_258_263 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_252_257 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_282_287 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_174_179 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_168_173 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_162_167 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_156_161 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_150_155 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_144_149 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_204_209 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_198_203 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_192_197 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_186_191 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_180_185 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_210_215 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_102_107 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_96_101 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_90_95 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_84_89 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_78_83 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_72_77 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_132_137 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_126_131 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_120_125 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_114_119 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_108_113 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_138_143 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_30_35 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_24_29 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_18_23 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_12_17 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_6_11 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_0_5 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_60_65 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_54_59 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_48_53 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_42_47 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_36_41 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_66_71 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_504_509 from module l2_ctrl__2 due to constant propagation
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_49/rxf_reg_0_15_42_47 from module nic__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_49/rxf_reg_0_15_36_41 from module nic__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_49/rxf_reg_0_15_30_35 from module nic__2 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_nic/i_49/rxf_reg_0_15_36_41 from module nic__2 due to constant propagation
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_510_511 from module l2_ctrl__3 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_504_509 from module l2_ctrl__3 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_462_467 from module l2_ctrl__3 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_456_461 from module l2_ctrl__3 due to constant propagation
+INFO: [Synth 8-7067] Removed DRAM instance u_l2/i_89/q_wdata_l1_reg_0_3_450_455 from module l2_ctrl__3 due to constant propagation
+INFO: [Common 17-14] Message 'Synth 8-7067' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Common 17-14] Message 'Synth 8-7067' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "msg_to_vc0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "req_wline" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "req_wdata" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "req_addr" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "req_wline" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "req_wdata" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "req_addr" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:40 ; elapsed = 00:03:14 . Memory (MB): peak = 1859.395 ; gain = 1255.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                    | RTL Object                | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|dir_ctrl                       | g_rx_lane[0].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[1].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[2].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[3].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[4].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[5].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[6].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[7].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|fpga_top                       | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|cpu_tile__parameterized0__GCB0 | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|u_l2                           | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|cpu_tile__parameterized1__GCB0 | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|u_l2                           | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|cpu_tile__parameterized2__GCB0 | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|u_l2                           | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[0].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[1].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[2].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[3].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
++-------------------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-------------------------------+----------------------------------------------+----------------+----------------------+----------------+
+|Module Name                    | RTL Object                                   | Inference      | Size (Depth x Width) | Primitives     | 
++-------------------------------+----------------------------------------------+----------------+----------------------+----------------+
+|l1_mesi_ctrl                   | g_active.way_data_ram_reg                    | User Attribute | 16 x 512             | RAM32M x 172   | 
+|l1_mesi_ctrl                   | g_active.txq_data_reg                        | User Attribute | 4 x 512              | RAM32M x 86    | 
+|dir_ctrl                       | rxq_meta_ram_reg                             | User Attribute | 16 x 33              | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[2].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[1].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[0].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[3].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | txq_data_reg                                 | User Attribute | 4 x 512              | RAM32M x 86    | 
+|fpga_top                       | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_l2                           | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|cpu_tile__parameterized0__GCB0 | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_l2                           | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|cpu_tile__parameterized1__GCB0 | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_l2                           | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|cpu_tile__parameterized2__GCB0 | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
++-------------------------------+----------------------------------------------+----------------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:49 ; elapsed = 00:03:24 . Memory (MB): peak = 1859.395 ; gain = 1255.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:17 ; elapsed = 00:03:52 . Memory (MB): peak = 1956.383 ; gain = 1352.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                    | RTL Object                | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|dir_ctrl                       | g_rx_lane[0].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[1].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[2].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[3].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[4].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[5].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[6].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[7].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|fpga_top                       | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|dir_ctrl                       | g_rx_lane[0].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[1].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[2].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[3].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[4].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[5].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[6].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[7].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|cpu_tile__parameterized0__GCB0 | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|u_l2                           | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|dir_ctrl                       | g_rx_lane[0].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[1].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[2].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[3].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[4].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[5].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[6].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[7].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|cpu_tile__parameterized1__GCB0 | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|u_l2                           | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|dir_ctrl                       | g_rx_lane[0].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[1].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[2].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[3].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[4].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[5].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[6].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|dir_ctrl                       | g_rx_lane[7].lane_ram_reg | 16 x 64(READ_FIRST)    | W |   | 16 x 64(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|cpu_tile__parameterized2__GCB0 | u_adp/q_wdata_reg         | 8 x 512(READ_FIRST)    | W |   | 8 x 512(WRITE_FIRST)   |   | R | Port A and B     | 1      | 7      | 
+|u_l2                           | u_bank/way_data_reg       | 32 x 512(READ_FIRST)   | W |   | 32 x 512(WRITE_FIRST)  |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[0].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[1].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[2].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
+|\g_mem[3].u_mem                | mem_reg                   | 256 x 512(READ_FIRST)  | W |   | 256 x 512(WRITE_FIRST) |   | R | Port A and B     | 1      | 7      | 
++-------------------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++-------------------------------+----------------------------------------------+----------------+----------------------+----------------+
+|Module Name                    | RTL Object                                   | Inference      | Size (Depth x Width) | Primitives     | 
++-------------------------------+----------------------------------------------+----------------+----------------------+----------------+
+|l1_mesi_ctrl                   | g_active.way_data_ram_reg                    | User Attribute | 16 x 512             | RAM32M x 172   | 
+|l1_mesi_ctrl                   | g_active.txq_data_reg                        | User Attribute | 4 x 512              | RAM32M x 86    | 
+|dir_ctrl                       | rxq_meta_ram_reg                             | User Attribute | 16 x 33              | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[2].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[1].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[0].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[3].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | txq_data_reg                                 | User Attribute | 4 x 512              | RAM32M x 86    | 
+|fpga_top                       | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|\g_tile[0].u_cpu_tilei_1 /u_l2 | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|dir_ctrl                       | rxq_meta_ram_reg                             | User Attribute | 16 x 33              | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[2].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[1].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[0].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[3].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | txq_data_reg                                 | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[3].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_l2                           | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|cpu_tile__parameterized0__GCB0 | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|dir_ctrl                       | rxq_meta_ram_reg                             | User Attribute | 16 x 33              | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[2].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[1].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[0].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[3].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | txq_data_reg                                 | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[1].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_l2                           | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|cpu_tile__parameterized1__GCB0 | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|dir_ctrl                       | rxq_meta_ram_reg                             | User Attribute | 16 x 33              | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[2].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[1].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[0].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | g_dir_meta[3].way_meta_ram_reg               | User Attribute | 8 x 34               | RAM32M x 6     | 
+|dir_ctrl                       | txq_data_reg                                 | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[3].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[2].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[1].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[4].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[2].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_router                       | g_in_ram[0].g_p_on.g_in_vc[0].mem_reg        | User Attribute | 4 x 64               | RAM32M x 11    | 
+|u_l2                           | u_bank/g_l2_meta[0].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[1].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[2].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|u_l2                           | u_bank/g_l2_meta[3].way_meta_ram_reg         | User Attribute | 8 x 22               | RAM16X1S x 22  | 
+|cpu_tile__parameterized2__GCB0 | u_adp/wb_data_reg                            | User Attribute | 4 x 512              | RAM32M x 86    | 
+|u_nic                          | txf_reg                                      | User Attribute | 16 x 64              | RAM32M x 11    | 
+|u_mux                          | g_head[2].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[0].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[2].g_head_vc[0].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[3].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[1].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
+|u_mux                          | g_head[1].g_head_vc[2].g_bank.q_bank_ram_reg | User Attribute | 32 x 68              | RAM32M x 12    | 
++-------------------------------+----------------------------------------------+----------------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[0].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[1].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[2].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[3].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[4].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[5].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[6].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[7].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[0].u_cpu_tilei_1/u_l2/u_bank/way_data_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[0].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[1].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[2].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[3].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[4].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[5].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[6].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[1].u_cpu_tile/u_dir/g_rx_lane[7].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[0].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[1].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[2].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[3].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[4].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[5].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[6].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[2].u_cpu_tile/u_dir/g_rx_lane[7].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[0].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[1].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[2].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[3].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[4].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[5].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[6].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[3].u_cpu_tile/u_dir/g_rx_lane[7].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[0].u_mem/mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[1].u_mem/mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[2].u_mem/mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/g_mem[3].u_mem/mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[1].u_cpu_tilei_3/u_mesh/g_tile[1].u_cpu_tile/u_l2/u_bank/way_data_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[2].u_cpu_tilei_5/u_mesh/g_tile[2].u_cpu_tile/u_l2/u_bank/way_data_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_tile[3].u_cpu_tilei_7/u_mesh/g_tile[3].u_cpu_tile/u_l2/u_bank/way_data_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:37 ; elapsed = 00:04:13 . Memory (MB): peak = 1956.383 ; gain = 1352.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[0].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[1].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[2].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mesh/g_tile[0].u_cpu_tile/u_dir/g_rx_lane[3].lane_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Common 17-14] Message 'Synth 8-7052' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:48 ; elapsed = 00:04:24 . Memory (MB): peak = 1985.668 ; gain = 1381.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:48 ; elapsed = 00:04:25 . Memory (MB): peak = 1985.668 ; gain = 1381.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:57 ; elapsed = 00:04:33 . Memory (MB): peak = 2029.328 ; gain = 1425.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:57 ; elapsed = 00:04:33 . Memory (MB): peak = 2029.328 ; gain = 1425.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:04:01 ; elapsed = 00:04:37 . Memory (MB): peak = 2051.258 ; gain = 1447.309
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:04:01 ; elapsed = 00:04:37 . Memory (MB): peak = 2051.258 ; gain = 1447.309
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |BUFG        |     2|
+|2     |CARRY4      |   327|
+|3     |LUT1        |   172|
+|4     |LUT2        |  3527|
+|5     |LUT3        |  7435|
+|6     |LUT4        |  6987|
+|7     |LUT5        |  9303|
+|8     |LUT6        | 15686|
+|9     |MMCME2_BASE |     1|
+|10    |MUXF7       |   683|
+|11    |MUXF8       |    64|
+|12    |RAM16X1S    |   352|
+|13    |RAM32M      |  1999|
+|14    |RAM32X1D    |    94|
+|15    |RAMB18E1    |    12|
+|17    |RAMB36E1    |   116|
+|19    |FDCE        | 14336|
+|20    |FDPE        |   113|
+|21    |FDRE        |  7620|
+|22    |IBUF        |     2|
+|23    |OBUF        |     4|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:04:01 ; elapsed = 00:04:37 . Memory (MB): peak = 2051.258 ; gain = 1447.309
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 401 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:22 ; elapsed = 00:04:25 . Memory (MB): peak = 2051.258 ; gain = 1271.277
+Synthesis Optimization Complete : Time (s): cpu = 00:04:01 ; elapsed = 00:04:39 . Memory (MB): peak = 2051.258 ; gain = 1447.309
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.808 . Memory (MB): peak = 2056.410 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3648 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2120.805 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2446 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+  RAM16X1S => RAM32X1S (RAMS32): 352 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1999 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 94 instances
+
+Synth Design complete | Checksum: e13d87ad
+INFO: [Common 17-83] Releasing license: Synthesis
+537 Infos, 300 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:04:19 ; elapsed = 00:04:59 . Memory (MB): peak = 2120.805 ; gain = 1750.570
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.104 . Memory (MB): peak = 2120.805 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/vivado_build/cdac_project_clean/noc_2x2_zedboard.runs/synth_1/fpga_top.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2120.805 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file fpga_top_utilization_synth.rpt -pb fpga_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 18:05:23 2026...

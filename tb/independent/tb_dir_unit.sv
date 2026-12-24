@@ -318,14 +318,14 @@ module tb_dir_unit;
     @(posedge clk); @(negedge clk);
     release dut.state; release dut.evict_sub; release dut.v_addr; release dut.v_sharers;
     release dut.inv_mask; release dut.v_dirty; release dut.dline; release dut.req_tile;
-    inject(MSG_PUTM, 2'd1, 32'h0000_0200, 1'b1, 1'b0, 512'hDEAD_BEEF_CAFE_BABE);
+    inject(MSG_PUTM, 2'd1, 32'h0000_0200, 1'b1, 1'b0, 512'hC0DE_CDAC_CAFE_CDAC);
     repeat (30) @(negedge clk);
     begin
       bit got_ack;
       got_ack = 0;
       foreach (txq[i]) if (txq[i].m == MSG_PUTACK && txq[i].dst == 2'd1 && txq[i].addr == 32'h0000_0200) got_ack = 1;
       check("T5 EVICT_INV_SHARERS + PUTM writes dirty data to bank and sends PUTACK",
-            (bank_writes > 0) && (last_write_data == 512'hDEAD_BEEF_CAFE_BABE) &&
+            (bank_writes > 0) && (last_write_data == 512'hC0DE_CDAC_CAFE_CDAC) &&
             (last_write_addr == 32'h0000_0200) && got_ack && (dbg_v_dirty == 1'b1) &&
             (dir_state_o == DIR_MEM_WAIT));
     end
@@ -560,7 +560,7 @@ module tb_dir_unit;
     force dut.state = DIR_I; force dut.dline = 32'h0000_0800; force dut.valid = 1'b0;
     @(posedge clk); @(negedge clk);
     release dut.state; release dut.dline; release dut.valid;
-    inject(MSG_PUTM, 2'd1, 32'h0000_0800, 1'b1, 1'b0, 512'h0800_DEAD_BEEF);
+    inject(MSG_PUTM, 2'd1, 32'h0000_0800, 1'b1, 1'b0, 512'h0800_C0DE_CDAC);
     repeat (25) @(negedge clk);
     inject(MSG_INVACK, 2'd1, 32'h0000_0800, 1'b0, 1'b0, '0);
     repeat (10) @(negedge clk);

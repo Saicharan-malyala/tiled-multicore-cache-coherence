@@ -39,7 +39,7 @@ module tb_nic_vc;
     in_msg   = m;
     in_dst   = dst;
     in_addr  = addr;
-    in_data  = {8{64'hCAFE_BABE_1234_5678}};
+    in_data  = {8{64'hCAFE_CDAC_1234_5678}};
     in_we    = 1'b0;
     in_excl  = 1'b0;
     @(posedge clk);

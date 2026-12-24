@@ -148,7 +148,7 @@ module tb_mesh_2x2;
   logic [LINE_BITS-1:0] rd_val;
   logic                 rd_hit;
   localparam logic [ADDR_W-1:0]    LINE_HOME0 = 32'h0000_0040;
-  localparam logic [LINE_BITS-1:0] PAT_TILE1  = {8{64'hCAFE_BABE_0001_0001}};
+  localparam logic [LINE_BITS-1:0] PAT_TILE1  = {8{64'hCAFE_CDAC_0001_0001}};
 
   // 8-address shared pool spanning all 4 home tiles (addr[12:11]=0..3) and set conflicts
   logic [ADDR_W-1:0]    rand_addrs [0:7];
@@ -264,8 +264,8 @@ module tb_mesh_2x2;
     $display("[DIR-T2]    @%0t ns | Tile 2 -> Home 0 | LOAD  | addr=%08h | L1_HIT(S=1) | data[63:0]=%016h | PASS",
              $time, LINE_HOME0, rd_val[63:0]);
 
-    issue_write(3, LINE_HOME0, {8{64'hDEAD_BEEF_3333_3333}});
-    gold_line[0] = {8{64'hDEAD_BEEF_3333_3333}};
+    issue_write(3, LINE_HOME0, {8{64'hC0DE_CDAC_3333_3333}});
+    gold_line[0] = {8{64'hC0DE_CDAC_3333_3333}};
     $display("[DIR-T3]    @%0t ns | Tile 3 -> Home 0 | STORE | addr=%08h | INV_SHARERS | data[63:0]=%016h | PASS",
              $time, LINE_HOME0, gold_line[0][63:0]);
 
