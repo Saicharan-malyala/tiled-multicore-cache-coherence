@@ -1,0 +1,80 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu Dec 24 18:05:41 2026
+| Host         : VICTUS-15 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/saich/Downloads/cdac_project/artifacts/vivado/02_synthesis/reports/synthesis_utilization_hierarchical.rpt
+| Design       : fpga_top
+| Device       : xc7z020clg484-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------+---------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|           Instance           |              Module             | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------------------+---------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| fpga_top                     |                           (top) |      46369 |      37833 |    8536 |    0 | 22069 |    116 |     12 |          0 |
+|   (fpga_top)                 |                           (top) |          1 |          1 |       0 |    0 |    26 |      0 |      0 |          0 |
+|   g_core[0].u_core           |                       core_proc |         75 |         75 |       0 |    0 |    23 |      0 |      0 |          0 |
+|   g_mem[0].u_mem             |                        fpga_mem |         68 |         68 |       0 |    0 |   256 |      7 |      1 |          0 |
+|   g_mem[1].u_mem             |                      fpga_mem_0 |         68 |         68 |       0 |    0 |   256 |      7 |      1 |          0 |
+|   g_mem[2].u_mem             |                      fpga_mem_1 |         68 |         68 |       0 |    0 |   256 |      7 |      1 |          0 |
+|   g_mem[3].u_mem             |                      fpga_mem_2 |         68 |         68 |       0 |    0 |   256 |      7 |      1 |          0 |
+|   u_mesh                     |                        mesh_top |      46020 |      37484 |    8536 |    0 | 20994 |     88 |      8 |          0 |
+|     g_tile[0].u_cpu_tile     |                        cpu_tile |      15785 |      12853 |    2932 |    0 |  6255 |     22 |      2 |          0 |
+|       (g_tile[0].u_cpu_tile) |                        cpu_tile |        320 |        232 |      88 |    0 |  1070 |      0 |      0 |          0 |
+|       u_adp                  |               l2_mem_adapter_15 |       1059 |        715 |     344 |    0 |   875 |      7 |      1 |          0 |
+|       u_dir                  |                     dir_ctrl_16 |       2595 |       2131 |     464 |    0 |   484 |      8 |      0 |          0 |
+|       u_l1                   |                    l1_mesi_ctrl |       5556 |       4524 |    1032 |    0 |  1373 |      0 |      0 |          0 |
+|       u_l2                   |                      l2_ctrl_17 |        763 |        763 |       0 |    0 |   660 |      7 |      1 |          0 |
+|         (u_l2)               |                      l2_ctrl_17 |          9 |          9 |       0 |    0 |   574 |      0 |      0 |          0 |
+|         u_bank               |                      l2_bank_19 |        754 |        754 |       0 |    0 |    86 |      7 |      1 |          0 |
+|       u_mux                  |                  intra_tile_mux |       1614 |       1182 |     432 |    0 |   286 |      0 |      0 |          0 |
+|       u_nic                  |                          nic_18 |        394 |        350 |      44 |    0 |   602 |      0 |      0 |          0 |
+|       u_router               |                          router |       3485 |       2957 |     528 |    0 |   905 |      0 |      0 |          0 |
+|     g_tile[1].u_cpu_tile     |        cpu_tile__parameterized0 |       9985 |       8117 |    1868 |    0 |  4913 |     22 |      2 |          0 |
+|       (g_tile[1].u_cpu_tile) |        cpu_tile__parameterized0 |        316 |        228 |      88 |    0 |  1070 |      0 |      0 |          0 |
+|       u_adp                  |                l2_mem_adapter_9 |       1065 |        721 |     344 |    0 |   887 |      7 |      1 |          0 |
+|       u_dir                  |                     dir_ctrl_10 |       2593 |       2129 |     464 |    0 |   484 |      8 |      0 |          0 |
+|       u_l1                   | l1_mesi_ctrl__parameterized0_11 |         34 |         34 |       0 |    0 |    32 |      0 |      0 |          0 |
+|       u_l2                   |                      l2_ctrl_12 |        749 |        749 |       0 |    0 |   648 |      7 |      1 |          0 |
+|         (u_l2)               |                      l2_ctrl_12 |          9 |          9 |       0 |    0 |   562 |      0 |      0 |          0 |
+|         u_bank               |                      l2_bank_14 |        740 |        740 |       0 |    0 |    86 |      7 |      1 |          0 |
+|       u_mux                  |  intra_tile_mux__parameterized0 |       1450 |       1050 |     400 |    0 |   285 |      0 |      0 |          0 |
+|       u_nic                  |                          nic_13 |        394 |        350 |      44 |    0 |   602 |      0 |      0 |          0 |
+|       u_router               |          router__parameterized0 |       3384 |       2856 |     528 |    0 |   905 |      0 |      0 |          0 |
+|     g_tile[2].u_cpu_tile     |        cpu_tile__parameterized1 |      10117 |       8249 |    1868 |    0 |  4913 |     22 |      2 |          0 |
+|       (g_tile[2].u_cpu_tile) |        cpu_tile__parameterized1 |        316 |        228 |      88 |    0 |  1070 |      0 |      0 |          0 |
+|       u_adp                  |                l2_mem_adapter_3 |       1065 |        721 |     344 |    0 |   887 |      7 |      1 |          0 |
+|       u_dir                  |                      dir_ctrl_4 |       2593 |       2129 |     464 |    0 |   484 |      8 |      0 |          0 |
+|       u_l1                   |  l1_mesi_ctrl__parameterized0_5 |         34 |         34 |       0 |    0 |    32 |      0 |      0 |          0 |
+|       u_l2                   |                       l2_ctrl_6 |        749 |        749 |       0 |    0 |   648 |      7 |      1 |          0 |
+|         (u_l2)               |                       l2_ctrl_6 |          9 |          9 |       0 |    0 |   562 |      0 |      0 |          0 |
+|         u_bank               |                       l2_bank_8 |        740 |        740 |       0 |    0 |    86 |      7 |      1 |          0 |
+|       u_mux                  |  intra_tile_mux__parameterized1 |       1451 |       1051 |     400 |    0 |   285 |      0 |      0 |          0 |
+|       u_nic                  |                           nic_7 |        394 |        350 |      44 |    0 |   602 |      0 |      0 |          0 |
+|       u_router               |          router__parameterized1 |       3515 |       2987 |     528 |    0 |   905 |      0 |      0 |          0 |
+|     g_tile[3].u_cpu_tile     |        cpu_tile__parameterized2 |      10133 |       8265 |    1868 |    0 |  4913 |     22 |      2 |          0 |
+|       (g_tile[3].u_cpu_tile) |        cpu_tile__parameterized2 |        320 |        232 |      88 |    0 |  1070 |      0 |      0 |          0 |
+|       u_adp                  |                  l2_mem_adapter |       1065 |        721 |     344 |    0 |   887 |      7 |      1 |          0 |
+|       u_dir                  |                        dir_ctrl |       2591 |       2127 |     464 |    0 |   484 |      8 |      0 |          0 |
+|       u_l1                   |    l1_mesi_ctrl__parameterized0 |         35 |         35 |       0 |    0 |    32 |      0 |      0 |          0 |
+|       u_l2                   |                         l2_ctrl |        749 |        749 |       0 |    0 |   648 |      7 |      1 |          0 |
+|         (u_l2)               |                         l2_ctrl |          9 |          9 |       0 |    0 |   562 |      0 |      0 |          0 |
+|         u_bank               |                         l2_bank |        740 |        740 |       0 |    0 |    86 |      7 |      1 |          0 |
+|       u_mux                  |  intra_tile_mux__parameterized2 |       1458 |       1058 |     400 |    0 |   285 |      0 |      0 |          0 |
+|       u_nic                  |                             nic |        394 |        350 |      44 |    0 |   602 |      0 |      0 |          0 |
+|       u_router               |          router__parameterized2 |       3521 |       2993 |     528 |    0 |   905 |      0 |      0 |          0 |
+|   u_rst_sync                 |                      reset_sync |          1 |          1 |       0 |    0 |     2 |      0 |      0 |          0 |
++------------------------------+---------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+
+

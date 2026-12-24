@@ -1,0 +1,48 @@
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_fpga_top_behav xil_defaultlib.tb_fpga_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.tile_pkg
+Compiling module xil_defaultlib.reset_sync
+Compiling module xil_defaultlib.core_proc(TILE_ID=2'b0,SELF_TEST...
+Compiling module xil_defaultlib.core_proc(TILE_ID=2'b01)
+Compiling module xil_defaultlib.core_proc(TILE_ID=2'b10)
+Compiling module xil_defaultlib.core_proc(TILE_ID=2'b11)
+Compiling module xil_defaultlib.l1_mesi_ctrl_default
+Compiling module xil_defaultlib.router(PORT_MASK=5'b01011)
+Compiling module xil_defaultlib.nic_default
+Compiling module xil_defaultlib.dir_ctrl(PROBE_EN=1'b0)
+Compiling module xil_defaultlib.l2_bank_default
+Compiling module xil_defaultlib.l2_ctrl_default
+Compiling module xil_defaultlib.l2_mem_adapter
+Compiling module xil_defaultlib.home_decode(TILE_ID=2'b0)
+Compiling module xil_defaultlib.intra_tile_mux(TILE_ID=2'b0)
+Compiling module xil_defaultlib.cpu_tile(TILE_ID=2'b0,PORT_MASK=...
+Compiling module xil_defaultlib.l1_mesi_ctrl(CORE_EN=1'b0)
+Compiling module xil_defaultlib.router(PORT_MASK=5'b01101)
+Compiling module xil_defaultlib.home_decode(TILE_ID=2'b01)
+Compiling module xil_defaultlib.intra_tile_mux(TILE_ID=2'b01)
+Compiling module xil_defaultlib.cpu_tile(TILE_ID=2'b01,PORT_MASK...
+Compiling module xil_defaultlib.router(PORT_MASK=5'b10011)
+Compiling module xil_defaultlib.home_decode(TILE_ID=2'b10)
+Compiling module xil_defaultlib.intra_tile_mux(TILE_ID=2'b10)
+Compiling module xil_defaultlib.cpu_tile(TILE_ID=2'b10,PORT_MASK...
+Compiling module xil_defaultlib.router(PORT_MASK=5'b10101)
+Compiling module xil_defaultlib.home_decode(TILE_ID=2'b11)
+Compiling module xil_defaultlib.intra_tile_mux(TILE_ID=2'b11)
+Compiling module xil_defaultlib.cpu_tile(TILE_ID=2'b11,PORT_MASK...
+Compiling module xil_defaultlib.mesh_top(L1_ACTIVE=4'b01)
+Compiling module xil_defaultlib.fpga_mem_default
+Compiling module xil_defaultlib.fpga_top_default
+Compiling module xil_defaultlib.tb_fpga_top
+WARNING: [XSIM 43-3373] "C:/Users/saich/Downloads/cdac_project/tb/sv/tb_fpga_top.sv" Line 27. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+WARNING: [XSIM 43-3373] "C:/Users/saich/Downloads/cdac_project/tb/sv/tb_fpga_top.sv" Line 28. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_fpga_top_behav

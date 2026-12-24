@@ -1,0 +1,35 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/pkg/tile_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/core/core_proc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module core_proc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/tile/cpu_tile.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu_tile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/directory/dir_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dir_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/mesh/fpga_mem.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpga_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/mesh/fpga_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpga_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/tile/home_decode.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module home_decode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/tile/intra_tile_mux.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module intra_tile_mux
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/l1/l1_mesi_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module l1_mesi_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_bank.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module l2_bank
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module l2_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/l2/l2_mem_adapter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module l2_mem_adapter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/mesh/mesh_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mesh_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/nic/nic.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module nic
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/prim/reset_sync.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/rtl/router/router.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module router
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/saich/Downloads/cdac_project/tb/sv/tb_fpga_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_fpga_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/vivado_build/cdac_project_clean/noc_2x2_zedboard.sim/sim_fpga/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

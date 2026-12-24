@@ -1,0 +1,89 @@
+Time resolution is 1 ps
+[DIR-T1]    @600000 ns | Tile 1 -> Home 0 | STORE | addr=00000040 | DIRTY_M     | data[63:0]=cafebabe00010001 | PASS
+[DIR-T1b]   @1500000 ns | Tile 2 -> Home 0 | LOAD  | addr=00000040 | FWD_GETS(M) | data[63:0]=cafebabe00010001 | PASS
+[DIR-T2]    @1530000 ns | Tile 2 -> Home 0 | LOAD  | addr=00000040 | L1_HIT(S=1) | data[63:0]=cafebabe00010001 | PASS
+[DIR-T3]    @2380000 ns | Tile 3 -> Home 0 | STORE | addr=00000040 | INV_SHARERS | data[63:0]=deadbeef33333333 | PASS
+[DIR-T4a]   @2890000 ns | Tile 3 -> Home 0 | FLUSH | addr=00000040 | PUTM_WB     | data[63:0]=deadbeef33333333 | PASS
+[DIR-T4b]   @3140000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | POST_FLUSH  | data[63:0]=deadbeef33333333 | PASS
+[PASS] Directed Tests 1-4: RAW dirty forward, hit, invalidation, and CORE_FLUSH verified.
+[DIR-T5a]   @3170000 ns | Tile 0 -> Home 0 | STORE | addr=00000040 | ALIAS_TAG0  | data[63:0]=11110000aaaa0000 | PASS
+[DIR-T5b]   @3470000 ns | Tile 0 -> Home 0 | STORE | addr=00002040 | ALIAS_TAG1  | data[63:0]=22220000bbbb0004 | PASS
+[DIR-T5c]   @3770000 ns | Tile 0 -> Home 0 | STORE | addr=00004040 | EVICT_PUTM  | data[63:0]=33330000cccc0005 | PASS
+[DIR-T5d]   @4430000 ns | Tile 1 -> Home 0 | LOAD  | addr=00000040 | EVICT_READ  | data[63:0]=11110000aaaa0000 | PASS
+[PASS] Directed Test 5: L1 2-way conflict eviction & clean writeback verified.
+------------------------------------------------------------------------------------------
+[RANDOM SUITE START] Seed=101 | Ops=20 | 4 Tiles (T0..T3) x 4 Home Nodes (H0..H3)
+------------------------------------------------------------------------------------------
+[RAND S101 #01/20] @4990000 ns | Tile 0 -> Home 1 | LOAD  | addr=00000840 | MISS->NOC   | data[63:0]=0000000000000000 | PASS
+[RAND S101 #02/20] @5650000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=8dde771b00006501 | PASS
+[RAND S101 #03/20] @5680000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S101 #04/20] @6280000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=779dc6fc00006503 | PASS
+[RAND S101 #05/20] @6310000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S101 #06/20] @6340000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S101 #07/20] @6370000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S101 #08/20] @6400000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=dc6fc00d00006507 | PASS
+[RAND S101 #09/20] @6430000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S101 #10/20] @6460000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=1bf0037b00006509 | PASS
+[RAND S101 #11/20] @6490000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S101 #12/20] @6520000 ns | Tile 0 -> Home 1 | LOAD  | addr=00000840 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S101 #13/20] @6550000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S101 #14/20] @6580000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S101 #15/20] @6610000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S101 #16/20] @6640000 ns | Tile 0 -> Home 1 | LOAD  | addr=00000840 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S101 #17/20] @6670000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S101 #18/20] @6700000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=7bcffc8b00006511 | PASS
+[RAND S101 #19/20] @7360000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=de7fe45800006512 | PASS
+[RAND S101 #20/20] @7390000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[PASS] Random Seed 101: 20 mixed LOAD/STORE/FLUSH coherence transactions verified.
+------------------------------------------------------------------------------------------
+[RANDOM SUITE START] Seed=202 | Ops=20 | 4 Tiles (T0..T3) x 4 Home Nodes (H0..H3)
+------------------------------------------------------------------------------------------
+[RAND S202 #01/20] @7420000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=f1bbcb980000ca00 | PASS
+[RAND S202 #02/20] @7450000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S202 #03/20] @8050000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | MISS->NOC   | data[63:0]=0000000000000000 | PASS
+[RAND S202 #04/20] @8610000 ns | Tile 1 -> Home 3 | STORE | addr=00001840 | COH_UPG/WR  | data[63:0]=779730270000ca03 | PASS
+[RAND S202 #05/20] @8640000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=bcb9813a0000ca04 | PASS
+[RAND S202 #06/20] @8670000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S202 #07/20] @8700000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=2e604ea80000ca06 | PASS
+[RAND S202 #08/20] @8730000 ns | Tile 1 -> Home 3 | STORE | addr=00001840 | COH_UPG/WR  | data[63:0]=730275470000ca07 | PASS
+[RAND S202 #09/20] @8760000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=9813aa390000ca08 | PASS
+[RAND S202 #10/20] @8790000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=c09d51c80000ca09 | PASS
+[RAND S202 #11/20] @8820000 ns | Tile 1 -> Home 3 | STORE | addr=00001840 | COH_UPG/WR  | data[63:0]=04ea8e470000ca0a | PASS
+[RAND S202 #12/20] @8850000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=2754723c0000ca0b | PASS
+[RAND S202 #13/20] @8880000 ns | Tile 0 -> Home 1 | LOAD  | addr=00000840 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S202 #14/20] @8910000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S202 #15/20] @8940000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=a8e4788a0000ca0e | PASS
+[RAND S202 #16/20] @8970000 ns | Tile 1 -> Home 3 | STORE | addr=00001840 | COH_UPG/WR  | data[63:0]=4723c4570000ca0f | PASS
+[RAND S202 #17/20] @9000000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S202 #18/20] @9030000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S202 #19/20] @9060000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=4788afad0000ca12 | PASS
+[RAND S202 #20/20] @9090000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[PASS] Random Seed 202: 20 mixed LOAD/STORE/FLUSH coherence transactions verified.
+------------------------------------------------------------------------------------------
+[RANDOM SUITE START] Seed=303 | Ops=20 | 4 Tiles (T0..T3) x 4 Home Nodes (H0..H3)
+------------------------------------------------------------------------------------------
+[RAND S303 #01/20] @9120000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S303 #02/20] @9150000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=8dde25ad00012f01 | PASS
+[RAND S303 #03/20] @9180000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=6ef12d6900012f02 | PASS
+[RAND S303 #04/20] @9210000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=77896b4a00012f03 | PASS
+[RAND S303 #05/20] @9240000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S303 #06/20] @9270000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=e25ad2ab00012f05 | PASS
+[RAND S303 #07/20] @9300000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=12d6955d00012f06 | PASS
+[RAND S303 #08/20] @9330000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S303 #09/20] @9360000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[RAND S303 #10/20] @9390000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=ad2abbac00012f09 | PASS
+[RAND S303 #11/20] @9420000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S303 #12/20] @9450000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S303 #13/20] @9480000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=5577580900012f0c | PASS
+[RAND S303 #14/20] @9510000 ns | Tile 2 -> Home 0 | STORE | addr=00004040 | COH_UPG/WR  | data[63:0]=abbac04b00012f0d | PASS
+[RAND S303 #15/20] @9540000 ns | Tile 2 -> Home 0 | STORE | addr=00002040 | COH_UPG/WR  | data[63:0]=5dd6025800012f0e | PASS
+[RAND S303 #16/20] @9570000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S303 #17/20] @9600000 ns | Tile 0 -> Home 0 | LOAD  | addr=00000040 | L1_HIT      | data[63:0]=11110000aaaa0000 | PASS
+[RAND S303 #18/20] @9630000 ns | Tile 3 -> Home 3 | FLUSH | addr=00001980 | INV/WB_ACK  | exp[63:0] =0000000000000000 | PASS
+[RAND S303 #19/20] @9660000 ns | Tile 3 -> Home 0 | STORE | addr=00000180 | COH_UPG/WR  | data[63:0]=6025807c00012f12 | PASS
+[RAND S303 #20/20] @9690000 ns | Tile 1 -> Home 2 | LOAD  | addr=00001040 | L1_HIT      | data[63:0]=0000000000000000 | PASS
+[PASS] Random Seed 303: 20 mixed LOAD/STORE/FLUSH coherence transactions verified.
+[FAULT-CAUGHT] Negative Case #1: Corrupted backing-mem bit-flip (bad0dead00000001 != 0) trapped cleanly.
+[FAULT-CAUGHT] Negative Case #2: Malformed header length trapped by len_mismatch=0001.
+TB_MESH_2X2 PASSED: Directed + 60 Randomized Ops + 2 Fault-Trap Cases verified.
+$finish called at time : 10285 ns : File "C:/Users/saich/Downloads/cdac_project/tb/sv/tb_mesh_2x2.sv" Line 357

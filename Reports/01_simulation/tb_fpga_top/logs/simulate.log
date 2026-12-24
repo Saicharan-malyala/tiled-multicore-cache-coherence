@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+[PASS] Phase 1 (seed=101): ZedBoard BTNC reset released & CORE[0] self-test passed (led=1010).
+[FAULT-CAUGHT] Phase 2: Stuck reset_btn=1 keeps LED1 PASS=0 (confirms active-HIGH BTNC polarity).
+[FAULT-CAUGHT] Phase 3: Injected fault asserted LED2 ERR=1 and dropped LED1 PASS=0 (led=1100).
+TB_FPGA_TOP PASSED: Both PASS self-test and FAIL fault-trap LEDs verified.
+$finish called at time : 2875 ns : File "C:/Users/saich/Downloads/cdac_project/tb/sv/tb_fpga_top.sv" Line 112
